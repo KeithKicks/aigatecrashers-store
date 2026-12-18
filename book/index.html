@@ -519,7 +519,7 @@
           </ul>
         </div>
 
-        <!-- FORM: Wire to CF form or replace action with your form handler URL -->
+        <!-- FORM: posts to /api/lead.php, which saves the contact in ClickFunnels and emails Keith -->
         <div class="book-form">
           <div class="form-success" id="formSuccess">
             <div class="success-icon">✅</div>
@@ -527,9 +527,8 @@
             <p>Thanks for reaching out. Keith will personally reply within 2 business days.</p>
           </div>
 
-          <form id="bookingForm" action="https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID" method="POST" novalidate>
-            <!-- To activate: sign up at formspree.io, create a form, and replace REPLACE_WITH_FORMSPREE_ID with your form ID -->
-            <input type="hidden" name="_subject" value="New Booking Inquiry — AI Gatecrashers">
+          <form id="bookingForm" action="/api/lead.php" method="POST" novalidate>
+            <input type="hidden" name="form" value="booking">
             <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
             <div class="form-row">
@@ -591,6 +590,9 @@
               <input type="text" id="referral" name="referral" placeholder="Referral, social media, Google, etc.">
             </div>
 
+            <p id="formError" role="alert" style="display:none;color:#c0392b;font-weight:600;margin:0 0 12px">
+              That didn't go through. Please try again, or email <a href="mailto:hello@aigatecrashers.com">hello@aigatecrashers.com</a> directly.
+            </p>
             <button type="submit" class="form-submit-btn">Send My Inquiry →</button>
             <p class="form-note">No spam, ever. Your information is used only to respond to your inquiry.</p>
           </form>
@@ -685,18 +687,20 @@
       document.getElementById('inquiry').scrollIntoView({ behavior: 'smooth' });
     });
 
-    // Form handler — shows success state on valid submit
-    // When Formspree ID is active this fires after fetch; if not, shows success UI anyway
+    // Form handler: shows the success state only once the inquiry is saved
     var form = document.getElementById('bookingForm');
     var success = document.getElementById('formSuccess');
+    var formError = document.getElementById('formError');
 
     form.addEventListener('submit', function(e) {
       e.preventDefault();
       if (!form.checkValidity()) { form.reportValidity(); return; }
 
       var btn = form.querySelector('.form-submit-btn');
+      var label = btn.textContent;
       btn.textContent = 'Sending…';
       btn.disabled = true;
+      formError.style.display = 'none';
 
       fetch(form.action, {
         method: 'POST',
@@ -704,13 +708,14 @@
         headers: { 'Accept': 'application/json' }
       })
       .then(function(r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
         form.style.display = 'none';
         success.style.display = 'block';
       })
       .catch(function() {
-        // Fallback: show success anyway and mailto as backup
-        form.style.display = 'none';
-        success.style.display = 'block';
+        formError.style.display = 'block';
+        btn.textContent = label;
+        btn.disabled = false;
       });
     });
   </script>
