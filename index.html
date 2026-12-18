@@ -161,6 +161,7 @@
         <a href="/#trainings">Trainings</a>
         <a href="/store/">Store</a>
         <a href="/blog/">Blog</a>
+        <a href="/book/">Book Keith</a>
         <a href="/#usecases" class="live">For non-profits</a>
       </nav>
 
@@ -170,7 +171,7 @@
           Search
           <kbd>⌘K</kbd>
         </a>
-        <a href="mailto:hello@aigatecrashers.com" class="nav-login">Sign in</a>
+        <a href="https://academy.aigatecrashers.com/customers" class="nav-login">Sign in</a>
         <a href="/#newsletter" class="nav-cta">
           Get 50 free prompts
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
@@ -719,16 +720,43 @@
         <p>A curated pack of 50 copy-paste prompts for owners, non-profit staff, and first-timers. One email, instant download, no course-bro tactics.</p>
       </div>
       <div class="cta-form">
-        <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Sent ✓'">
-          <input type="email" placeholder="your@email.com" required aria-label="Email" />
-          <button type="submit">Send the prompts</button>
+        <form id="newsletter-form" action="https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID" method="POST">
+          <input type="email" name="email" placeholder="your@email.com" required aria-label="Email" />
+          <input type="hidden" name="_subject" value="50 Free Prompts Request" />
+          <button type="submit" id="newsletter-btn">Send the prompts</button>
         </form>
+        <div id="newsletter-success" style="display:none;color:#0fa4d9;font-weight:600;font-size:1rem;padding:8px 0;">
+          ✓ You're in! Check your inbox for the 50 prompts.
+        </div>
         <div class="cta-perks">
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> No spam, ever</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Unsub in one click</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Built by a human</span>
         </div>
       </div>
+      <script>
+        (function(){
+          var form = document.getElementById('newsletter-form');
+          if (!form) return;
+          form.addEventListener('submit', function(e){
+            e.preventDefault();
+            var btn = document.getElementById('newsletter-btn');
+            btn.textContent = 'Sending…';
+            btn.disabled = true;
+            fetch(form.action, {
+              method: 'POST',
+              body: new FormData(form),
+              headers: { 'Accept': 'application/json' }
+            }).then(function(r){
+              document.getElementById('newsletter-success').style.display = 'block';
+              form.style.display = 'none';
+            }).catch(function(){
+              btn.textContent = 'Send the prompts';
+              btn.disabled = false;
+            });
+          });
+        })();
+      </script>
     </div>
   </div>
 </section>
