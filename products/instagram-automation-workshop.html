@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Instagram Automation Workshop — Automate a Full Year of Posts in 45 Minutes | AI Gatecrashers</title>
+  <meta name="description" content="If you can copy and paste, you can automate an entire year of Instagram posts. 45-minute workshop + templates + blueprint. Just $7.">
+  <link rel="canonical" href="https://aigatecrashers.com/products/instagram-automation-workshop.html">
+  <meta property="og:title" content="The Instagram Automation Workshop — Automate a Full Year of Posts in 45 Minutes | AI Gatecrashers">
+  <meta property="og:description" content="Stop posting manually. Learn the AI framework that automates 365 days of Instagram content — in one afternoon. Just $7.">
+  <meta property="og:type" content="product">
+  <meta property="og:url" content="https://aigatecrashers.com/products/instagram-automation-workshop.html">
+  <meta property="og:site_name" content="AI Gatecrashers">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@aigatecrashers">
+  <meta name="twitter:title" content="The Instagram Automation Workshop — Automate a Full Year of Posts in 45 Minutes | AI Gatecrashers">
+  <meta name="twitter:description" content="Stop posting manually. Automate 365 days of Instagram content with AI. 45-minute workshop, $7.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=2026-04-20g">
+
+  <style>
+    /* === INSTAGRAM WORKSHOP — PAGE-SPECIFIC STYLES === */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+    .stat-pill {
+      text-align: center;
+      padding: 1.25rem 0.75rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-card);
+    }
+    .stat-pill .stat-num {
+      display: block;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1;
+      margin-bottom: 0.35rem;
+    }
+    .stat-pill .stat-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    /* What's included list */
+    .includes-list {
+      list-style: none;
+      padding: 0;
+      margin: 1.5rem 0;
+    }
+    .includes-list li {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding: 1.1rem 1.4rem;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-card);
+      margin-bottom: 0.65rem;
+      background: var(--bg-card);
+      transition: border-color var(--transition), transform var(--transition);
+    }
+    .includes-list li:hover {
+      border-color: var(--primary);
+      transform: translateX(4px);
+    }
+    .includes-icon {
+      font-size: 1.4rem;
+      line-height: 1;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .includes-text strong {
+      display: block;
+      color: var(--text-heading);
+      font-size: 0.98rem;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+    .includes-text p {
+      font-size: 0.875rem;
+      margin: 0;
+      color: var(--text-muted);
+    }
+    .includes-value {
+      margin-left: auto;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+      align-self: center;
+    }
+    /* Value math */
+    .value-math {
+      background: linear-gradient(135deg, rgba(34,197,94,0.1), rgba(15,164,217,0.08));
+      border: 2px solid rgba(34,197,94,0.3);
+      border-radius: var(--radius-card);
+      padding: 1.75rem 2rem;
+      margin: 2rem 0;
+      text-align: center;
+    }
+    .value-math .vm-rows {
+      margin-bottom: 1rem;
+    }
+    .value-math .vm-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: var(--text-body);
+      padding: 0.3rem 0;
+      border-bottom: 1px solid rgba(34,197,94,0.15);
+    }
+    .value-math .vm-row:last-child { border-bottom: none; }
+    .value-math .vm-row span:last-child { color: var(--text-heading); font-weight: 600; }
+    .value-math .vm-result {
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--green);
+      line-height: 1;
+      margin: 0.75rem 0 0.4rem;
+    }
+    .value-math .vm-context {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .value-math .vm-context strong { color: var(--green); }
+    /* Testimonials */
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+      margin: 2rem 0;
+    }
+    .testimonial-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-card);
+      padding: 1.5rem;
+    }
+    .testimonial-card::before {
+      content: '\201C';
+      font-size: 3rem;
+      color: var(--primary);
+      opacity: 0.4;
+      line-height: 1;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+    .testimonial-card p { font-size: 0.95rem; font-style: italic; margin-bottom: 1rem; }
+    .testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
+    .testimonial-avatar {
+      width: 2.5rem; height: 2.5rem;
+      background: linear-gradient(135deg, var(--primary-bright), var(--primary));
+      border-radius: 50%; flex-shrink: 0;
+    }
+    .testimonial-name { font-weight: 600; color: var(--text-heading); font-size: 0.9rem; }
+    .testimonial-role { font-size: 0.8rem; color: var(--text-muted); }
+    /* Outcomes */
+    .outcomes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .outcome-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--primary);
+      border-radius: var(--radius-card);
+      padding: 1.1rem 1.3rem;
+    }
+    .outcome-card p { margin: 0; font-size: 0.93rem; }
+    /* DFY Upsell box */
+    .dfy-upsell {
+      background: linear-gradient(135deg, rgba(15,164,217,0.1), rgba(76,201,240,0.06));
+      border: 1.5px solid rgba(15,164,217,0.35);
+      border-radius: var(--radius-card);
+      padding: 2rem;
+      margin: 2.5rem 0;
+      text-align: center;
+    }
+    .dfy-upsell .upsell-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+    .dfy-upsell h3 { font-size: 1.25rem; margin-bottom: 0.75rem; }
+    .dfy-upsell p { font-size: 0.95rem; margin-bottom: 1.25rem; color: var(--text-body); max-width: 520px; margin-left: auto; margin-right: auto; }
+    .dfy-upsell .upsell-link {
+      display: inline-block;
+      padding: 0.8rem 1.75rem;
+      background: linear-gradient(135deg, var(--primary-bright), var(--primary));
+      color: #fff;
+      border-radius: var(--radius-btn);
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: opacity var(--transition), transform var(--transition);
+    }
+    .dfy-upsell .upsell-link:hover { opacity: 0.9; transform: translateY(-1px); }
+    .dfy-upsell .upsell-note {
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    @media (max-width: 640px) {
+      .stats-row { grid-template-columns: repeat(2, 1fr); }
+      .testimonial-grid { grid-template-columns: 1fr; }
+      .includes-value { display: none; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "The Instagram Automation Workshop",
+    "description": "45-minute workshop that teaches you to automate an entire year of Instagram posts using AI — without hiring a social media manager or paying for expensive schedulers.",
+    "brand": { "@type": "Brand", "name": "AI Gatecrashers" },
+    "offers": {
+      "@type": "Offer",
+      "price": "7.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://aigatecrashers.com/products/instagram-automation-workshop.html"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aigatecrashers.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Store", "item": "https://aigatecrashers.com/store/" },
+      { "@type": "ListItem", "position": 3, "name": "The Instagram Automation Workshop", "item": "https://aigatecrashers.com/products/instagram-automation-workshop.html" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do I need a big following for this to work?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No — this system works whether you have 100 followers or 100,000. The automation is about consistency, not size. Consistent posting is actually what grows a following." }
+      },
+      {
+        "@type": "Question",
+        "name": "What tools do I need?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The workshop includes a Necessary Tools Training that walks you through exactly what to use — most are free or have free tiers. ChatGPT (free works), a scheduling tool, and your Instagram account. That's it." }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does it take to set up?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The workshop itself is 45 minutes. Most people complete their full automation setup in one afternoon. After that, the system runs on its own." }
+      },
+      {
+        "@type": "Question",
+        "name": "Will the posts sound like me?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — the Post Structure Templates and Brand Voice training inside the workshop teach you how to train the AI on your voice, your niche, and your audience. You review and approve before anything posts." }
+      },
+      {
+        "@type": "Question",
+        "name": "What if I want someone to set this up for me instead?",
+        "acceptedAnswer": { "@type": "Answer", "text": "That's exactly what the DFY Insta-365 service is. Keith builds your entire automation system for you — one strategy call, full build, 30 days of tune-ups. See the upgrade option on this page." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <!-- SHELL:HEADER:START -->
+<div class="nav-wrap" id="navWrap">
+  <div class="container">
+    <div class="nav">
+      <a href="/" class="brand">
+        <span class="brand-mark"></span>
+        <span class="wordmark" style="font-family: Helvetica"><span class="ai">Ai</span>GATECRASHERS</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="/#start">Start here</a>
+        <a href="/#trainings">Trainings</a>
+        <a href="/store/">Store</a>
+        <a href="/blog/">Blog</a>
+        <a href="/book/">Book Keith</a>
+        <a href="/#usecases" class="live">For non-profits</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="/store/" class="nav-search" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          Search
+          <kbd>⌘K</kbd>
+        </a>
+        <a href="https://academy.aigatecrashers.com/customers" class="nav-login">Sign in</a>
+        <a href="/#newsletter" class="nav-cta">
+          Get 50 free prompts
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <button class="nav-burger" aria-label="Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- SHELL:HEADER:END -->
+
+  <!-- BREADCRUMBS -->
+  <nav class="breadcrumbs container" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a>
+    <span class="breadcrumb-sep">&rsaquo;</span>
+    <a href="../store/">Store</a>
+    <span class="breadcrumb-sep">&rsaquo;</span>
+    <span>The Instagram Automation Workshop</span>
+  </nav>
+
+  <!-- PRODUCT HERO -->
+  <section class="product-hero product-hero--course has-cover">
+    <div class="container product-hero-inner with-cover">
+      <div class="product-hero-text">
+        <div class="product-badge">45-Minute Workshop</div>
+        <h1>The Instagram Automation Workshop</h1>
+        <p class="product-tagline">If you can copy and paste, you can automate an entire year of Instagram posts. Learn the AI framework that keeps you showing up — without spending hours every week.</p>
+        <div class="product-hero-price">
+          <span class="price-main">$7</span>
+          <span class="price-note">One-time purchase. Instant access. Keep forever.</span>
+        </div>
+        <div class="hero-cta-wrap" style="margin-top:1.5rem;">
+          <a href="https://academy.aigatecrashers.com/instagram-workshop" class="cta-button cta-button-lg" target="_blank" rel="noopener">Get Instant Access &mdash; $7</a>
+        </div>
+      </div>
+      <div class="product-hero-image">
+        <div class="card-image chatgpt">
+          <span class="card-image-label">Workshop + Templates</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS ROW -->
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat-pill"><span class="stat-num">45</span><span class="stat-label">Min Workshop</span></div>
+      <div class="stat-pill"><span class="stat-num">365</span><span class="stat-label">Days Automated</span></div>
+      <div class="stat-pill"><span class="stat-num">5</span><span class="stat-label">Resources Included</span></div>
+      <div class="stat-pill"><span class="stat-num">$865</span><span class="stat-label">Total Value</span></div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="product-main container">
+    <div class="product-layout">
+
+      <!-- LEFT COLUMN: Content -->
+      <div class="product-content">
+
+        <!-- Introduction -->
+        <section class="content-section">
+          <h2>Posting Every Day Is Killing Your Momentum</h2>
+          <p>You know you need to be on Instagram. You know consistency matters. But finding time to write captions, pick hashtags, plan content, and actually post — every single day — is exhausting.</p>
+          <p>Most small business owners either post sporadically (and feel guilty about it) or pay hundreds of dollars a month for a social media manager. There's a better option: build an AI-powered system that runs your Instagram posting on autopilot, so you're showing up for your audience whether you're in client meetings, on vacation, or just living your life.</p>
+          <p>This 45-minute workshop teaches you exactly how to build that system — from scratch, today, using tools most of which are free.</p>
+        </section>
+
+        <!-- What's Included -->
+        <section class="content-section">
+          <h2>Everything Included for $7</h2>
+
+          <!-- Value Math -->
+          <div class="value-math">
+            <div class="vm-rows">
+              <div class="vm-row"><span>45-Minute Live Workshop Training</span><span>$497 value</span></div>
+              <div class="vm-row"><span>Necessary Tools Training (step-by-step setup)</span><span>$197 value</span></div>
+              <div class="vm-row"><span>Automation Blueprint PDF</span><span>$47 value</span></div>
+              <div class="vm-row"><span>Post Structure Templates</span><span>$97 value</span></div>
+              <div class="vm-row"><span>Show-Up Guide &amp; Tool Checklist</span><span>$27 value</span></div>
+            </div>
+            <div class="vm-result">Yours for $7</div>
+            <div class="vm-context">Total value <strong>$865</strong> — you get everything for a cup of coffee.</div>
+          </div>
+
+          <ul class="includes-list">
+            <li>
+              <div class="includes-icon">🎬</div>
+              <div class="includes-text">
+                <strong>45-Minute Workshop Training</strong>
+                <p>The full framework for building an AI-powered Instagram posting system — recorded, on-demand, watch at your own pace.</p>
+              </div>
+              <span class="includes-value">$497 value</span>
+            </li>
+            <li>
+              <div class="includes-icon">🔧</div>
+              <div class="includes-text">
+                <strong>Necessary Tools Training</strong>
+                <p>Step-by-step setup for every tool you'll need — including the free ones. No tech experience required.</p>
+              </div>
+              <span class="includes-value">$197 value</span>
+            </li>
+            <li>
+              <div class="includes-icon">📋</div>
+              <div class="includes-text">
+                <strong>Automation Blueprint PDF</strong>
+                <p>Your complete reference guide for the full system — the framework on one page, ready to follow every time.</p>
+              </div>
+              <span class="includes-value">$47 value</span>
+            </li>
+            <li>
+              <div class="includes-icon">✍️</div>
+              <div class="includes-text">
+                <strong>Post Structure Templates</strong>
+                <p>Proven caption formats that perform — fill-in-the-blank for your niche, your voice, your audience.</p>
+              </div>
+              <span class="includes-value">$97 value</span>
+            </li>
+            <li>
+              <div class="includes-icon">✅</div>
+              <div class="includes-text">
+                <strong>Show-Up Guide &amp; Tool Checklist</strong>
+                <p>The quick-reference checklist so you never wonder what to do next when you sit down to batch content.</p>
+              </div>
+              <span class="includes-value">$27 value</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Who This Is For -->
+        <section class="content-section">
+          <h2>This Workshop Is Built For You If…</h2>
+          <div class="outcomes-grid">
+            <div class="outcome-card">
+              <p>✅ You run a small business and need consistent social presence without a full-time social media manager</p>
+            </div>
+            <div class="outcome-card">
+              <p>✅ You're a coach, consultant, or service provider who knows Instagram matters but never has time for it</p>
+            </div>
+            <div class="outcome-card">
+              <p>✅ You've tried posting consistently before and burned out — this time you want a system, not willpower</p>
+            </div>
+            <div class="outcome-card">
+              <p>✅ You're a non-profit or community organization that needs regular content without a marketing budget</p>
+            </div>
+            <div class="outcome-card">
+              <p>✅ You're curious about AI automation but want to start with something practical that shows real results</p>
+            </div>
+            <div class="outcome-card">
+              <p>✅ You want to spend less than an afternoon setting this up, then forget about it for the rest of the year</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- What You'll Achieve -->
+        <section class="content-section">
+          <h2>After the Workshop, You'll Be Able To…</h2>
+          <ul class="includes-list">
+            <li>
+              <div class="includes-icon">📅</div>
+              <div class="includes-text">
+                <strong>Batch an entire month (or year) of content in one session</strong>
+                <p>One focused afternoon creates posts that run automatically for weeks without you touching it again.</p>
+              </div>
+            </li>
+            <li>
+              <div class="includes-icon">🤖</div>
+              <div class="includes-text">
+                <strong>Generate on-brand captions that sound like you</strong>
+                <p>The AI learns your voice, your niche, and your audience — posts don't sound generic or robotic.</p>
+              </div>
+            </li>
+            <li>
+              <div class="includes-icon">⏰</div>
+              <div class="includes-text">
+                <strong>Reclaim hours of your week — permanently</strong>
+                <p>No more daily "what should I post today?" panic. The system handles it so you don't have to.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="content-section">
+          <h2>What People Are Saying</h2>
+          <div class="testimonial-grid">
+            <div class="testimonial-card">
+              <p>"I was spending 2–3 hours every week trying to come up with Instagram content for my photography studio. After this workshop I set up the system in one afternoon and now it runs itself. Best $7 I've ever spent on my business."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"></div>
+                <div>
+                  <div class="testimonial-name">Sandra M.</div>
+                  <div class="testimonial-role">Portrait photographer, small business owner</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p>"As a nonprofit director I always knew we needed Instagram presence but we had no budget for a social media person. This workshop taught our volunteer coordinator to set up the whole system in an afternoon. We've been consistently posting for 4 months without it taking anyone's time."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"></div>
+                <div>
+                  <div class="testimonial-name">Denise W.</div>
+                  <div class="testimonial-role">Executive Director, community nonprofit</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p>"I run a local yoga studio and tried every social media tip I could find. Nothing stuck because I never had time. The automation workshop finally solved the problem — I'm showing up every day on Instagram and I barely think about it."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"></div>
+                <div>
+                  <div class="testimonial-name">Tanya R.</div>
+                  <div class="testimonial-role">Yoga studio owner</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.5rem;">* Results vary. Testimonials from workshop participants.</p>
+        </section>
+
+        <!-- DFY Upsell -->
+        <div class="dfy-upsell">
+          <div class="upsell-label">Want it done for you instead?</div>
+          <h3>Skip the Setup &mdash; We'll Build It For You</h3>
+          <p>The workshop teaches you how. The DFY Insta-365 service does it for you — Keith builds your complete Instagram automation system from scratch. One strategy call, full custom build, 30 days of optimization included.</p>
+          <a href="https://academy.aigatecrashers.com/dfy-insta-365" class="upsell-link" target="_blank" rel="noopener">Learn About DFY Insta-365 &rarr; $497</a>
+          <div class="upsell-note">One-time investment. Most clients save 5–10 hours a week in perpetuity.</div>
+        </div>
+
+        <!-- FAQ -->
+        <section class="content-section faq-section">
+          <h2>Frequently Asked Questions</h2>
+
+          <details class="faq-item">
+            <summary>Do I need a big following for this to work?</summary>
+            <p>No — this system works whether you have 100 followers or 100,000. The automation is about consistency, not size. In fact, consistent posting is one of the most reliable ways to grow a following over time. Start where you are.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What tools do I need?</summary>
+            <p>The Necessary Tools Training inside the workshop walks you through exactly what to use. The core tools are ChatGPT (free tier works), a scheduling app (several free options are covered), and your Instagram account. You won't need any paid tools to get started.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How long does the full setup take?</summary>
+            <p>The workshop itself is 45 minutes. Most people complete their full automation setup — content batched, system configured, posts scheduled — in one afternoon. After that, the system runs on its own until you decide to refresh it.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Will the posts sound like me or like a robot?</summary>
+            <p>The Post Structure Templates and voice-training section inside the workshop teach you how to train the AI on your specific voice, tone, and audience. You review everything before it goes live — nothing posts without your approval. Over time, the outputs get better as the system learns your preferences.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What if I want someone to set this up for me?</summary>
+            <p>That's exactly what DFY Insta-365 is. Keith sets up your entire automation system — strategy call, custom build, 30-day tune-up included. See the section above or visit the <a href="https://academy.aigatecrashers.com/dfy-insta-365" target="_blank" rel="noopener">DFY Insta-365 page</a> for details.</p>
+          </details>
+        </section>
+
+      </div><!-- /product-content -->
+
+      <!-- RIGHT COLUMN: Purchase Box -->
+      <aside class="product-purchase-box js-sticky-box">
+        <div class="purchase-box-inner">
+          <div class="purchase-price">
+            <span class="purchase-price-main">$7</span>
+            <span class="purchase-price-note">One-time &mdash; Instant access</span>
+          </div>
+          <ul class="purchase-includes">
+            <li>&#10003; 45-minute workshop training</li>
+            <li>&#10003; Automation Blueprint PDF</li>
+            <li>&#10003; Post Structure Templates</li>
+            <li>&#10003; Necessary Tools Training</li>
+            <li>&#10003; Show-Up Guide &amp; checklist</li>
+            <li>&#10003; Works with free tools</li>
+            <li>&#10003; Instant access — keep forever</li>
+            <li>&#10003; 30-day money-back guarantee</li>
+          </ul>
+          <a href="https://academy.aigatecrashers.com/instagram-workshop" class="cta-button cta-button-lg" target="_blank" rel="noopener" style="display:block;text-align:center;">Get Instant Access &mdash; $7</a>
+          <div class="purchase-guarantee">
+            <span class="guarantee-icon">&#128737;</span>
+            30-Day Money-Back Guarantee
+          </div>
+          <div style="margin-top:1.25rem;padding-top:1.25rem;border-top:1px solid var(--border-light);text-align:center;">
+            <p style="font-size:0.78rem;color:var(--text-muted);margin:0 0 0.6rem;">Want us to build it for you?</p>
+            <a href="https://academy.aigatecrashers.com/dfy-insta-365" target="_blank" rel="noopener" style="font-size:0.82rem;font-weight:600;color:var(--primary);">DFY Insta-365 &rarr; $497</a>
+          </div>
+        </div>
+      </aside>
+
+    </div><!-- /product-layout -->
+  </main>
+
+  <!-- BOTTOM CTA -->
+  <section class="product-cta-section">
+    <div class="container product-cta-inner">
+      <h2>Stop Manually Posting. Start Automating.</h2>
+      <p>The Instagram Automation Workshop gives you the complete framework — workshop, templates, blueprint, and tools guide — for less than a cup of coffee. Set it up once, show up consistently forever.</p>
+      <a href="https://academy.aigatecrashers.com/instagram-workshop" class="cta-button cta-button-lg" target="_blank" rel="noopener">Get Instant Access &mdash; $7</a>
+      <p class="cta-sub">Instant delivery &bull; Works with free tools &bull; 30-day guarantee</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <!-- SHELL:FOOTER:START -->
+<footer class="site-footer-v2">
+  <div class="container">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="/assets/logo-stacked.png" alt="AI Gatecrashers" style="width:140px;height:auto;margin-bottom:16px;display:block" />
+        <p>Plain-English AI training, prompt packs, and playbooks for small businesses, non-profits, and first-time AI users. Built by Keith Allen Schuh.</p>
+        <div class="f-socials">
+          <a href="https://twitter.com/aigatecrashers" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2H21l-6.522 7.455L22 22h-5.85l-4.586-5.99L6.3 22H3.544l6.98-7.978L2 2h6.056l4.14 5.473L18.244 2zm-1.02 18h1.546L7.5 4H5.96l11.264 16z"/></svg></a>
+          <a href="https://instagram.com/aigatecrashers" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="https://youtube.com/@aigatecrashers" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-4-.5-5.8a3 3 0 0 0-2.1-2.1C18.6 3.6 12 3.6 12 3.6s-6.6 0-8.4.5a3 3 0 0 0-2.1 2.1C1 8 1 12 1 12s0 4 .5 5.8a3 3 0 0 0 2.1 2.1c1.8.5 8.4.5 8.4.5s6.6 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 16 23 12 23 12zM10 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+          <a href="mailto:hello@aigatecrashers.com" aria-label="Email"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Start</h4>
+        <a href="/#start">New to AI</a>
+        <a href="/#trainings">Trainings</a>
+        <a href="/#usecases">For non-profits</a>
+        <a href="/#newsletter">Free prompts</a>
+      </div>
+      <div class="f-col">
+        <h4>Products</h4>
+        <a href="/products/chatgpt-accelerator-challenge.html">ChatGPT Accelerator</a>
+        <a href="/products/7-figure-ai-roadmap.html">7-Figure AI Roadmap</a>
+        <a href="/products/nonprofit-ai-playbook.html">Non-profit Playbook</a>
+        <a href="/products/marketing-sops-pack.html">Marketing SOPs</a>
+        <a href="/store/">All products</a>
+      </div>
+      <div class="f-col">
+        <h4>Connect</h4>
+        <a href="mailto:hello@aigatecrashers.com">hello@aigatecrashers.com</a>
+        <a href="/blog/">Blog</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/#faq">Refund policy</a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 AI Gatecrashers.</span>
+      <span class="built">Built by one human, with care <span style="color:var(--warm)">♥</span></span>
+    </div>
+  </div>
+</footer>
+<script src="/js/nav.js?v=2026-04-20c"></script>
+<!-- SHELL:FOOTER:END -->
+
+</body>
+</html>

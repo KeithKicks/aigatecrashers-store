@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The ChatGPT Academy — From Zero to Confident in Days, Not Months | AI Gatecrashers</title>
+  <meta name="description" content="A clear, beginner-friendly system to get genuinely comfortable with ChatGPT. 15 lessons, 2 certification badges, 3 AI tools included. $47 — lifetime access.">
+  <link rel="canonical" href="https://aigatecrashers.com/products/chatgpt-academy.html">
+  <meta property="og:title" content="The ChatGPT Academy — From Zero to Confident in Days, Not Months | AI Gatecrashers">
+  <meta property="og:description" content="Beginner-friendly. Judgment-free. 15 lessons that take you from overwhelmed to genuinely capable with ChatGPT. $47, lifetime access.">
+  <meta property="og:type" content="product">
+  <meta property="og:url" content="https://aigatecrashers.com/products/chatgpt-academy.html">
+  <meta property="og:site_name" content="AI Gatecrashers">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@aigatecrashers">
+  <meta name="twitter:title" content="The ChatGPT Academy — From Zero to Confident in Days, Not Months | AI Gatecrashers">
+  <meta name="twitter:description" content="15 lessons. 2 certification badges. A private, judgment-free path from confused to confident with ChatGPT. $47.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=2026-04-20g">
+
+  <style>
+    /* === CHATGPT ACADEMY — PAGE-SPECIFIC STYLES === */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+    .stat-pill {
+      text-align: center;
+      padding: 1.25rem 0.75rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-card);
+    }
+    .stat-pill .stat-num {
+      display: block;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1;
+      margin-bottom: 0.35rem;
+    }
+    .stat-pill .stat-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    /* Stage headers */
+    .stage-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.1rem 1.4rem;
+      border-radius: var(--radius-card);
+      margin-bottom: 0.5rem;
+    }
+    .stage-header.stage-1 { background: linear-gradient(135deg, rgba(15,164,217,0.12), rgba(76,201,240,0.07)); border: 1px solid rgba(15,164,217,0.25); }
+    .stage-header.stage-2 { background: linear-gradient(135deg, rgba(124,58,237,0.12), rgba(15,164,217,0.07)); border: 1px solid rgba(124,58,237,0.25); }
+    .stage-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.8rem;
+      border-radius: var(--radius-full);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .stage-badge.s1 { background: var(--primary); color: #fff; }
+    .stage-badge.s2 { background: var(--accent-purple, #7c3aed); color: #fff; }
+    .stage-header h3 { margin: 0; font-size: 1.05rem; }
+    .stage-header .stage-cert {
+      margin-left: auto;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    /* Curriculum list */
+    .curriculum-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0 1.75rem;
+    }
+    .curriculum-list li {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding: 1rem 1.4rem;
+      border: 1px solid var(--border-light);
+      border-top: none;
+      background: var(--bg-card);
+      transition: border-color var(--transition);
+    }
+    .curriculum-list li:last-child { border-radius: 0 0 var(--radius-card) var(--radius-card); }
+    .curriculum-list li:hover { border-color: var(--primary); }
+    .lesson-num {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 2rem;
+      height: 2rem;
+      background: linear-gradient(135deg, var(--primary-bright), var(--primary));
+      border-radius: 50%;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+    }
+    .lesson-num.s2 { background: linear-gradient(135deg, #9b59b6, #7c3aed); }
+    .lesson-text strong {
+      display: block;
+      color: var(--text-heading);
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+    .lesson-text p { font-size: 0.86rem; margin: 0; color: var(--text-muted); }
+    /* Bonuses */
+    .bonus-list {
+      list-style: none;
+      padding: 0;
+      margin: 1.5rem 0;
+    }
+    .bonus-list li {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding: 1.1rem 1.4rem;
+      border: 1px solid rgba(245,158,11,0.3);
+      border-radius: var(--radius-card);
+      margin-bottom: 0.65rem;
+      background: linear-gradient(135deg, rgba(245,158,11,0.06), rgba(255,107,53,0.04));
+    }
+    .bonus-icon { font-size: 1.4rem; line-height: 1; flex-shrink: 0; margin-top: 2px; }
+    .bonus-text strong { display: block; color: var(--text-heading); font-size: 0.98rem; font-weight: 600; margin-bottom: 0.2rem; }
+    .bonus-text p { font-size: 0.875rem; margin: 0; color: var(--text-muted); }
+    .bonus-value { margin-left: auto; font-size: 0.82rem; color: var(--text-muted); white-space: nowrap; flex-shrink: 0; align-self: center; font-weight: 600; }
+    /* Value math */
+    .value-math {
+      background: linear-gradient(135deg, rgba(34,197,94,0.1), rgba(15,164,217,0.08));
+      border: 2px solid rgba(34,197,94,0.3);
+      border-radius: var(--radius-card);
+      padding: 1.75rem 2rem;
+      margin: 2rem 0;
+      text-align: center;
+    }
+    .value-math .vm-rows { margin-bottom: 1rem; }
+    .value-math .vm-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: var(--text-body);
+      padding: 0.3rem 0;
+      border-bottom: 1px solid rgba(34,197,94,0.15);
+    }
+    .value-math .vm-row:last-child { border-bottom: none; }
+    .value-math .vm-row span:last-child { color: var(--text-heading); font-weight: 600; }
+    .value-math .vm-result { font-size: 2.2rem; font-weight: 900; color: var(--green); line-height: 1; margin: 0.75rem 0 0.4rem; }
+    .value-math .vm-context { font-size: 0.9rem; color: var(--text-muted); }
+    .value-math .vm-context strong { color: var(--green); }
+    /* Testimonials */
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+      margin: 2rem 0;
+    }
+    .testimonial-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-card);
+      padding: 1.5rem;
+    }
+    .testimonial-card::before {
+      content: '\201C';
+      font-size: 3rem;
+      color: var(--primary);
+      opacity: 0.4;
+      line-height: 1;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+    .testimonial-card p { font-size: 0.95rem; font-style: italic; margin-bottom: 1rem; }
+    .testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
+    .testimonial-avatar {
+      width: 2.5rem; height: 2.5rem;
+      background: linear-gradient(135deg, var(--primary-bright), var(--primary));
+      border-radius: 50%; flex-shrink: 0;
+    }
+    .testimonial-name { font-weight: 600; color: var(--text-heading); font-size: 0.9rem; }
+    .testimonial-role { font-size: 0.8rem; color: var(--text-muted); }
+    /* Outcomes */
+    .outcomes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .outcome-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--primary);
+      border-radius: var(--radius-card);
+      padding: 1.1rem 1.3rem;
+    }
+    .outcome-card p { margin: 0; font-size: 0.93rem; }
+    /* Upsell box */
+    .upsell-box {
+      background: linear-gradient(135deg, rgba(15,164,217,0.1), rgba(76,201,240,0.06));
+      border: 1.5px solid rgba(15,164,217,0.35);
+      border-radius: var(--radius-card);
+      padding: 2rem;
+      margin: 2.5rem 0;
+      text-align: center;
+    }
+    .upsell-box .upsell-label {
+      font-size: 0.72rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.09em;
+      color: var(--primary); margin-bottom: 0.5rem;
+    }
+    .upsell-box h3 { font-size: 1.25rem; margin-bottom: 0.75rem; }
+    .upsell-box p { font-size: 0.95rem; margin-bottom: 1.25rem; color: var(--text-body); max-width: 520px; margin-left: auto; margin-right: auto; }
+    .upsell-link {
+      display: inline-block;
+      padding: 0.8rem 1.75rem;
+      background: linear-gradient(135deg, var(--primary-bright), var(--primary));
+      color: #fff; border-radius: var(--radius-btn);
+      font-weight: 700; font-size: 0.95rem;
+      text-decoration: none;
+      transition: opacity var(--transition), transform var(--transition);
+    }
+    .upsell-link:hover { opacity: 0.9; transform: translateY(-1px); }
+    @media (max-width: 640px) {
+      .stats-row { grid-template-columns: repeat(2, 1fr); }
+      .testimonial-grid { grid-template-columns: 1fr; }
+      .bonus-value { display: none; }
+      .stage-header .stage-cert { display: none; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "The ChatGPT Academy",
+    "description": "A clear, beginner-friendly system to get comfortable and confident with ChatGPT — from zero to genuinely capable in days, not months.",
+    "provider": { "@type": "Organization", "name": "AI Gatecrashers" },
+    "offers": {
+      "@type": "Offer",
+      "price": "47.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://aigatecrashers.com/products/chatgpt-academy.html"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aigatecrashers.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Store", "item": "https://aigatecrashers.com/store/" },
+      { "@type": "ListItem", "position": 3, "name": "The ChatGPT Academy", "item": "https://aigatecrashers.com/products/chatgpt-academy.html" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is this really for beginners, or will I feel lost?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It's genuinely built for beginners — no tech background, no AI experience required. Stage 1 starts at absolute zero and moves at a pace where you always feel capable, never overwhelmed. Hundreds of first-time AI users have completed it." }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does the full Academy take to complete?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Stage 1 (8 lessons) takes most people 2–4 hours at a comfortable pace. Stage 2 (7 lessons + 11 mini-lessons) adds another 4–6 hours. Many people complete Stage 1 in a weekend and work through Stage 2 over the following week. It's fully self-paced — there's no schedule to keep." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need a paid ChatGPT subscription?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No — ChatGPT's free tier works for the majority of the Academy. A few Stage 2 lessons benefit from GPT-4 access, but alternatives are always noted. You can complete the entire Academy for free if needed." }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the certification badges?",
+        "acceptedAnswer": { "@type": "Answer", "text": "You earn the AI Essentials Certification Badge after completing Stage 1 and the AI Strategist Certification Badge after completing Stage 2. These are shareable credentials you can add to your LinkedIn profile, resume, or email signature." }
+      },
+      {
+        "@type": "Question",
+        "name": "What's the difference between this and the ChatGPT Accelerator Challenge?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The Accelerator Challenge ($27) is a 10-day structured challenge focused on getting you using ChatGPT confidently for daily tasks. The ChatGPT Academy ($47) is a fuller curriculum — 15 lessons plus 11 mini-lessons, two certification stages, and three custom AI tools included as bonuses. If you want more depth and credentials, the Academy is the right choice." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <!-- SHELL:HEADER:START -->
+<div class="nav-wrap" id="navWrap">
+  <div class="container">
+    <div class="nav">
+      <a href="/" class="brand">
+        <span class="brand-mark"></span>
+        <span class="wordmark" style="font-family: Helvetica"><span class="ai">Ai</span>GATECRASHERS</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="/#start">Start here</a>
+        <a href="/#trainings">Trainings</a>
+        <a href="/store/">Store</a>
+        <a href="/blog/">Blog</a>
+        <a href="/book/">Book Keith</a>
+        <a href="/#usecases" class="live">For non-profits</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="/store/" class="nav-search" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          Search
+          <kbd>⌘K</kbd>
+        </a>
+        <a href="https://academy.aigatecrashers.com/customers" class="nav-login">Sign in</a>
+        <a href="/#newsletter" class="nav-cta">
+          Get 50 free prompts
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <button class="nav-burger" aria-label="Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- SHELL:HEADER:END -->
+
+  <!-- BREADCRUMBS -->
+  <nav class="breadcrumbs container" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a>
+    <span class="breadcrumb-sep">&rsaquo;</span>
+    <a href="../store/">Store</a>
+    <span class="breadcrumb-sep">&rsaquo;</span>
+    <span>The ChatGPT Academy</span>
+  </nav>
+
+  <!-- PRODUCT HERO -->
+  <section class="product-hero product-hero--course has-cover">
+    <div class="container product-hero-inner with-cover">
+      <div class="product-hero-text">
+        <div class="product-badge">Full 2-Stage Course + Certifications</div>
+        <h1>The ChatGPT Academy</h1>
+        <p class="product-tagline">A clear, beginner-friendly system to get genuinely comfortable with ChatGPT — even if you've never used AI before. Go from zero to confident in days, not months.</p>
+        <div class="product-hero-price">
+          <span class="price-main">$47</span>
+          <span class="price-note">One-time purchase. Lifetime access. Self-paced.</span>
+        </div>
+        <div class="hero-cta-wrap" style="margin-top:1.5rem;">
+          <a href="https://academy.aigatecrashers.com/chatgpt-academy" class="cta-button cta-button-lg" target="_blank" rel="noopener">Enroll in the Academy &mdash; $47</a>
+        </div>
+      </div>
+      <div class="product-hero-image">
+        <div class="card-image courses">
+          <span class="card-image-label">2-Stage Course</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS ROW -->
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat-pill"><span class="stat-num">15</span><span class="stat-label">Core Lessons</span></div>
+      <div class="stat-pill"><span class="stat-num">11</span><span class="stat-label">Mini-Lessons</span></div>
+      <div class="stat-pill"><span class="stat-num">2</span><span class="stat-label">Certifications</span></div>
+      <div class="stat-pill"><span class="stat-num">3</span><span class="stat-label">AI Tools Included</span></div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="product-main container">
+    <div class="product-layout">
+
+      <!-- LEFT COLUMN: Content -->
+      <div class="product-content">
+
+        <!-- Introduction -->
+        <section class="content-section">
+          <h2>You're Not Behind. You Just Need a Clear Path.</h2>
+          <p>AI is moving fast. Every day there's a new article, a new tool, a new thing you're supposed to know. It's easy to feel like you've already missed your window — like ChatGPT is something other, more technical people are using while you're still trying to figure out what to ask it.</p>
+          <p>You haven't missed it. You just haven't had a clear, structured path that starts at the beginning and takes you somewhere real. That's what the ChatGPT Academy is.</p>
+          <p>It's not a YouTube playlist or a generic crash course. It's a private, two-stage curriculum designed for people who learn better when someone actually explains things in plain English — without assuming you already know the jargon, without moving too fast, and without making you feel behind before you even start.</p>
+        </section>
+
+        <!-- Curriculum -->
+        <section class="content-section">
+          <h2>The Two-Stage Curriculum</h2>
+
+          <!-- Stage 1 -->
+          <div class="stage-header stage-1">
+            <span class="stage-badge s1">Stage 1</span>
+            <h3>AI Essentials — Build the Foundation</h3>
+            <span class="stage-cert">🏅 Earns AI Essentials Badge</span>
+          </div>
+          <ol class="curriculum-list">
+            <li>
+              <div class="lesson-num">1</div>
+              <div class="lesson-text">
+                <strong>What AI Actually Is (and Isn't)</strong>
+                <p>Cut through the hype. Understand what ChatGPT can and can't do so you use it confidently instead of cautiously.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num">2</div>
+              <div class="lesson-text">
+                <strong>Getting Set Up the Right Way</strong>
+                <p>Account setup, settings that matter, free vs. paid — everything you need before your first real prompt.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num">3</div>
+              <div class="lesson-text">
+                <strong>Your First Real Tasks</strong>
+                <p>Hands-on from day one. Real prompts, real outputs — writing, summarizing, brainstorming, and more.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num">4</div>
+              <div class="lesson-text">
+                <strong>The Role-Task-Format Framework</strong>
+                <p>The single most useful prompt structure you'll ever learn. Use this and every output gets dramatically better.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num">5</div>
+              <div class="lesson-text">
+                <strong>Writing Assistance That Actually Works</strong>
+                <p>Emails, proposals, social posts, bios — how to collaborate with ChatGPT so the final product sounds like you.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num">6</div>
+              <div class="lesson-text">
+                <strong>Brainstorming and Idea Generation</strong>
+                <p>Use AI as a thinking partner. Generate ideas, break through blocks, explore angles you'd never think of alone.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num">7</div>
+              <div class="lesson-text">
+                <strong>Research and Summarization</strong>
+                <p>Get information faster. Summarize long documents, extract key points, prepare for meetings in minutes not hours.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num">8</div>
+              <div class="lesson-text">
+                <strong>Building Your First AI Workflows</strong>
+                <p>String tasks together into repeatable systems. The moment ChatGPT stops being a tool and starts being a system.</p>
+              </div>
+            </li>
+          </ol>
+
+          <!-- Stage 2 -->
+          <div class="stage-header stage-2">
+            <span class="stage-badge s2">Stage 2</span>
+            <h3>AI Strategies — Go From Good to Expert</h3>
+            <span class="stage-cert">🏆 Earns AI Strategist Badge</span>
+          </div>
+          <ol class="curriculum-list">
+            <li>
+              <div class="lesson-num s2">9</div>
+              <div class="lesson-text">
+                <strong>Mastering Context and Memory</strong>
+                <p>How to give ChatGPT the right background so it gives you the right outputs — every single time.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num s2">10</div>
+              <div class="lesson-text">
+                <strong>The Enhanced 6-Part Framework</strong>
+                <p>The advanced version of Stage 1's framework. Unlock a new level of precision and control in every prompt.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num s2">11</div>
+              <div class="lesson-text">
+                <strong>Mega Prompts — One Prompt, Massive Output</strong>
+                <p>Build prompts that generate an entire week's worth of content, a complete strategy, or a full business plan in one go.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num s2">12</div>
+              <div class="lesson-text">
+                <strong>Building Custom GPT Bots for Your Business</strong>
+                <p>Create AI assistants trained on your voice, your products, and your audience — so every output is already on-brand.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num s2">13</div>
+              <div class="lesson-text">
+                <strong>AI Ethics and Using It Responsibly</strong>
+                <p>What to disclose, what to fact-check, and how to use AI in ways you can stand behind.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num s2">14</div>
+              <div class="lesson-text">
+                <strong>Advanced Business Applications</strong>
+                <p>Competitor analysis, pricing strategy, customer research, product ideation — AI as your strategic consultant.</p>
+              </div>
+            </li>
+            <li>
+              <div class="lesson-num s2">15</div>
+              <div class="lesson-text">
+                <strong>Storytelling, Image Generation &amp; Beyond</strong>
+                <p>Expand into creative territory — brand storytelling, AI image prompting, and the frontier of what's coming next.</p>
+              </div>
+            </li>
+          </ol>
+          <p style="font-size:0.85rem;color:var(--text-muted);">Stage 2 also includes 11 targeted mini-lessons covering competitor analysis, image generation, AI ethics, custom GPTs, and more — each one under 20 minutes.</p>
+        </section>
+
+        <!-- Bonuses -->
+        <section class="content-section">
+          <h2>Three Bonuses Included with Enrollment</h2>
+
+          <div class="value-math">
+            <div class="vm-rows">
+              <div class="vm-row"><span>The ChatGPT Academy (Stage 1 + Stage 2)</span><span>Core course</span></div>
+              <div class="vm-row"><span>Instagram Automation Workshop (bonus)</span><span>$497 value</span></div>
+              <div class="vm-row"><span>Brand Voice Studio Bot (bonus)</span><span>$197 value</span></div>
+              <div class="vm-row"><span>Social Media Post Creator Bot (bonus)</span><span>$197 value</span></div>
+            </div>
+            <div class="vm-result">All for $47</div>
+            <div class="vm-context">Over <strong>$891 in total value</strong> — yours with lifetime access.</div>
+          </div>
+
+          <ul class="bonus-list">
+            <li>
+              <div class="bonus-icon">🎁</div>
+              <div class="bonus-text">
+                <strong>Instagram Automation Workshop</strong>
+                <p>The full 45-minute workshop on automating a year of Instagram posts — included free with your Academy enrollment. Sold separately for $7.</p>
+              </div>
+              <span class="bonus-value">$497 value</span>
+            </li>
+            <li>
+              <div class="bonus-icon">🎨</div>
+              <div class="bonus-text">
+                <strong>Brand Voice Studio Bot</strong>
+                <p>A custom-built GPT trained to write in your brand's voice. Feed it your tone guidelines once — get on-brand content forever.</p>
+              </div>
+              <span class="bonus-value">$197 value</span>
+            </li>
+            <li>
+              <div class="bonus-icon">📱</div>
+              <div class="bonus-text">
+                <strong>Social Media Post Creator Bot</strong>
+                <p>An AI assistant that generates platform-ready posts for Instagram, LinkedIn, Facebook, and X — one input, multiple formats.</p>
+              </div>
+              <span class="bonus-value">$197 value</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Who This Is For -->
+        <section class="content-section">
+          <h2>This Academy Was Built For…</h2>
+          <div class="outcomes-grid">
+            <div class="outcome-card">
+              <p>✅ Complete beginners who've heard about AI but don't know where to start without feeling overwhelmed</p>
+            </div>
+            <div class="outcome-card">
+              <p>✅ Small business owners who want to use AI for real tasks — not just experiments — immediately</p>
+            </div>
+            <div class="outcome-card">
+              <p>✅ Non-profit staff who need to do more with less and want AI to help stretch every hour</p>
+            </div>
+            <div class="outcome-card">
+              <p>✅ Coaches, consultants, and freelancers who want to deliver better work faster without burning out</p>
+            </div>
+            <div class="outcome-card">
+              <p>✅ Team leaders who want to get their whole team up to speed on AI quickly with a shared curriculum</p>
+            </div>
+            <div class="outcome-card">
+              <p>✅ Anyone who tried ChatGPT, felt underwhelmed, and wants to understand why it wasn't working</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="content-section">
+          <h2>What Academy Students Are Saying</h2>
+          <div class="testimonial-grid">
+            <div class="testimonial-card">
+              <p>"I had tried watching YouTube videos about ChatGPT and always ended up more confused than before. The Academy was the first time everything clicked. Stage 1 alone was worth 10x the price — by Lesson 4 I was already using it for my client proposals."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"></div>
+                <div>
+                  <div class="testimonial-name">Brenda L.</div>
+                  <div class="testimonial-role">Independent HR consultant</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p>"I run a small nonprofit with a team of two. ChatGPT has basically become our third team member since I went through the Academy. We use it for grant applications, donor communications, event planning — things that used to take us days now take hours."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"></div>
+                <div>
+                  <div class="testimonial-name">Marcus T.</div>
+                  <div class="testimonial-role">Executive Director, literacy nonprofit</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p>"The Brand Voice Studio Bot alone is worth the $47. I spent an afternoon training it on my existing content and now every piece of writing I ask it to help with sounds like me — not like a robot trying to sound like me. The Academy is genuinely one of the best business investments I've made."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"></div>
+                <div>
+                  <div class="testimonial-name">Alicia M.</div>
+                  <div class="testimonial-role">Life and business coach</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.5rem;">* Testimonials from Academy students. Results vary.</p>
+        </section>
+
+        <!-- Upsell -->
+        <div class="upsell-box">
+          <div class="upsell-label">Ready to go further?</div>
+          <h3>Want the Complete Business-Building System?</h3>
+          <p>The Academy gives you the skills. The Ultra AI Business Builders Kit gives you the tools, templates, and guided onboarding to turn those skills into a real digital product business — with a 1:1 strategy call included.</p>
+          <a href="https://academy.aigatecrashers.com/ultra-ai-business-builders-kit" class="upsell-link" target="_blank" rel="noopener">See the Ultra AI Business Builders Kit &rarr; $497</a>
+        </div>
+
+        <!-- FAQ -->
+        <section class="content-section faq-section">
+          <h2>Frequently Asked Questions</h2>
+
+          <details class="faq-item">
+            <summary>Is this really for beginners, or will I feel lost?</summary>
+            <p>It's genuinely built for beginners — no tech background, no AI experience required. Stage 1 starts at absolute zero and moves at a pace that always feels manageable. Hundreds of first-time AI users have completed it successfully, including people who were skeptical they could ever "get" AI.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How long does it take to complete?</summary>
+            <p>Stage 1 (8 lessons) takes most people 2–4 hours at a comfortable pace. Stage 2 (7 lessons + 11 mini-lessons) adds another 4–6 hours. Many people complete Stage 1 over a weekend and work through Stage 2 during the following week. It's 100% self-paced — no schedule, no deadlines. Your access never expires.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do I need a paid ChatGPT subscription?</summary>
+            <p>No — ChatGPT's free tier works for the majority of the Academy. A handful of Stage 2 exercises benefit from GPT-4 access, but free alternatives are always noted. You can complete the entire Academy without spending anything extra on tools.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What are the certification badges and how do I use them?</summary>
+            <p>You earn the AI Essentials Certification Badge after completing Stage 1, and the AI Strategist Certification Badge after completing Stage 2. Both are shareable digital credentials — add them to your LinkedIn profile, resume, email signature, or your own website to demonstrate your AI proficiency.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What's the difference between this and the ChatGPT Accelerator Challenge?</summary>
+            <p>The <a href="chatgpt-accelerator-challenge.html">Accelerator Challenge</a> ($27) is a 10-day structured challenge focused on daily hands-on practice. The Academy ($47) is a fuller two-stage curriculum — 15 core lessons, 11 mini-lessons, certification badges, and three AI tools included as bonuses. If you want structured depth and shareable credentials, the Academy is the right choice.</p>
+          </details>
+        </section>
+
+      </div><!-- /product-content -->
+
+      <!-- RIGHT COLUMN: Purchase Box -->
+      <aside class="product-purchase-box js-sticky-box">
+        <div class="purchase-box-inner">
+          <div class="purchase-price">
+            <span class="purchase-price-main">$47</span>
+            <span class="purchase-price-note">One-time &mdash; Lifetime access</span>
+          </div>
+          <ul class="purchase-includes">
+            <li>&#10003; Stage 1: 8 AI Essentials lessons</li>
+            <li>&#10003; Stage 2: 7 Strategy lessons</li>
+            <li>&#10003; 11 bonus mini-lessons</li>
+            <li>&#10003; AI Essentials Certification Badge</li>
+            <li>&#10003; AI Strategist Certification Badge</li>
+            <li>&#10003; Instagram Automation Workshop</li>
+            <li>&#10003; Brand Voice Studio Bot</li>
+            <li>&#10003; Social Media Post Creator Bot</li>
+            <li>&#10003; Fully self-paced &mdash; no deadlines</li>
+            <li>&#10003; 30-day money-back guarantee</li>
+          </ul>
+          <a href="https://academy.aigatecrashers.com/chatgpt-academy" class="cta-button cta-button-lg" target="_blank" rel="noopener" style="display:block;text-align:center;">Enroll Now &mdash; $47</a>
+          <div class="purchase-guarantee">
+            <span class="guarantee-icon">&#128737;</span>
+            30-Day Money-Back Guarantee
+          </div>
+        </div>
+      </aside>
+
+    </div><!-- /product-layout -->
+  </main>
+
+  <!-- BOTTOM CTA -->
+  <section class="product-cta-section">
+    <div class="container product-cta-inner">
+      <h2>Stop Feeling Behind. Start the ChatGPT Academy &mdash; $47</h2>
+      <p>15 lessons. 11 mini-lessons. 2 certification badges. 3 custom AI tools. One clear path from zero to genuinely confident — at your own pace, on your own schedule, for a price that makes it a no-brainer.</p>
+      <a href="https://academy.aigatecrashers.com/chatgpt-academy" class="cta-button cta-button-lg" target="_blank" rel="noopener">Enroll Now &mdash; $47</a>
+      <p class="cta-sub">Instant access &bull; Self-paced &bull; 30-day guarantee &bull; Lifetime access</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <!-- SHELL:FOOTER:START -->
+<footer class="site-footer-v2">
+  <div class="container">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="/assets/logo-stacked.png" alt="AI Gatecrashers" style="width:140px;height:auto;margin-bottom:16px;display:block" />
+        <p>Plain-English AI training, prompt packs, and playbooks for small businesses, non-profits, and first-time AI users. Built by Keith Allen Schuh.</p>
+        <div class="f-socials">
+          <a href="https://twitter.com/aigatecrashers" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2H21l-6.522 7.455L22 22h-5.85l-4.586-5.99L6.3 22H3.544l6.98-7.978L2 2h6.056l4.14 5.473L18.244 2zm-1.02 18h1.546L7.5 4H5.96l11.264 16z"/></svg></a>
+          <a href="https://instagram.com/aigatecrashers" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="https://youtube.com/@aigatecrashers" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-4-.5-5.8a3 3 0 0 0-2.1-2.1C18.6 3.6 12 3.6 12 3.6s-6.6 0-8.4.5a3 3 0 0 0-2.1 2.1C1 8 1 12 1 12s0 4 .5 5.8a3 3 0 0 0 2.1 2.1c1.8.5 8.4.5 8.4.5s6.6 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 16 23 12 23 12zM10 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+          <a href="mailto:hello@aigatecrashers.com" aria-label="Email"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Start</h4>
+        <a href="/#start">New to AI</a>
+        <a href="/#trainings">Trainings</a>
+        <a href="/#usecases">For non-profits</a>
+        <a href="/#newsletter">Free prompts</a>
+      </div>
+      <div class="f-col">
+        <h4>Products</h4>
+        <a href="/products/chatgpt-accelerator-challenge.html">ChatGPT Accelerator</a>
+        <a href="/products/chatgpt-academy.html">ChatGPT Academy</a>
+        <a href="/products/nonprofit-ai-playbook.html">Non-profit Playbook</a>
+        <a href="/products/marketing-sops-pack.html">Marketing SOPs</a>
+        <a href="/store/">All products</a>
+      </div>
+      <div class="f-col">
+        <h4>Connect</h4>
+        <a href="mailto:hello@aigatecrashers.com">hello@aigatecrashers.com</a>
+        <a href="/blog/">Blog</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/#faq">Refund policy</a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 AI Gatecrashers.</span>
+      <span class="built">Built by one human, with care <span style="color:var(--warm)">♥</span></span>
+    </div>
+  </div>
+</footer>
+<script src="/js/nav.js?v=2026-04-20c"></script>
+<!-- SHELL:FOOTER:END -->
+
+</body>
+</html>

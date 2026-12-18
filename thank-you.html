@@ -161,13 +161,6 @@
     .ty-footer-note a { color: var(--primary); text-decoration: none; }
     .ty-footer-note a:hover { text-decoration: underline; }
 
-    .ty-order {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      margin-top: 14px;
-    }
-    .ty-order strong { color: var(--text-heading); font-weight: 600; }
-
     @media (max-width: 560px) {
       .ty-card { padding: 36px 24px; }
       .ty-card h1 { font-size: 1.6rem; }
@@ -189,6 +182,7 @@
         <a href="/#trainings">Trainings</a>
         <a href="/store/">Store</a>
         <a href="/blog/">Blog</a>
+        <a href="/book/">Book Keith</a>
         <a href="/#usecases" class="live">For non-profits</a>
       </nav>
 
@@ -198,7 +192,7 @@
           Search
           <kbd>⌘K</kbd>
         </a>
-        <a href="mailto:hello@aigatecrashers.com" class="nav-login">Sign in</a>
+        <a href="https://academy.aigatecrashers.com/customers" class="nav-login">Sign in</a>
         <a href="/#newsletter" class="nav-cta">
           Get 50 free prompts
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
@@ -216,14 +210,14 @@
     <div class="ty-card">
       <div class="ty-check">✓</div>
       <h1>You're in. Thank you.</h1>
-      <p class="lead">Your order went through and you're on the list. Your download and onboarding email should land in your inbox within a minute or two.</p>
+      <p class="lead">Your order went through — you're all set. Your download link is on its way. Check your inbox in the next minute or two.</p>
 
       <div class="ty-steps">
         <h2>What happens next</h2>
         <ol>
-          <li><strong>Check your inbox.</strong> Look for an email from <em>hello@aigatecrashers.com</em> with your download link(s). If you don't see it in 5 minutes, check spam.</li>
+          <li><strong>Check your inbox.</strong> ClickFunnels sends your download link automatically. If you don't see it in 5 minutes, check your spam folder.</li>
           <li><strong>Open the "Use this first" section.</strong> Every product starts with a quick-start so you can get a win in under an hour.</li>
-          <li><strong>Reply to the welcome email if you hit a wall.</strong> A real human (me, Keith) reads and answers every reply within 1 business day.</li>
+          <li><strong>Hit a wall? Just email me.</strong> Reply to your order confirmation or email <em>hello@aigatecrashers.com</em> — Keith personally answers within 1 business day.</li>
         </ol>
       </div>
 
@@ -237,22 +231,8 @@
         Every order has a 7-day, no-questions refund.
       </p>
 
-      <p class="ty-order" id="ty-order-ref"></p>
     </div>
   </main>
 
-  <script>
-    // Stripe appends ?session_id=... to the success URL. Show it for reference.
-    (function () {
-      try {
-        var params = new URLSearchParams(window.location.search);
-        var sid = params.get('session_id');
-        if (sid) {
-          var el = document.getElementById('ty-order-ref');
-          if (el) el.innerHTML = 'Order reference: <strong>' + sid.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 20) + '…</strong>';
-        }
-      } catch (e) { /* no-op */ }
-    })();
-  </script>
 </body>
 </html>
