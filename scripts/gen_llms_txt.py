@@ -134,6 +134,8 @@ def main() -> None:
     out.append("## Start here\n")
     out.append(f"- [Store]({BASE}/store/): every product in one place, grouped by what it helps with")
     out.append(f"- [Home]({BASE}/): what AI Gatecrashers is, who it is for, and the main FAQ")
+    if (ROOT / "about" / "index.html").exists():
+        out.append(f"- [About]({BASE}/about/): who Keith Allen Schuh is and why AI Gatecrashers exists")
     out.append(f"- [Book Keith]({BASE}/book/): keynotes, corporate AI training and team workshops")
     out.append(f"- [Blog]({BASE}/blog/): free guides on using AI at work\n")
 
