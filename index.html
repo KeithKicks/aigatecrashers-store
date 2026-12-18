@@ -721,11 +721,15 @@
         <p>A curated pack of 50 copy-paste prompts for owners, non-profit staff, and first-timers. One email, instant download, no course-bro tactics.</p>
       </div>
       <div class="cta-form">
-        <form id="newsletter-form" action="https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID" method="POST">
+        <form id="newsletter-form" action="/api/lead.php" method="POST">
           <input type="email" name="email" placeholder="your@email.com" required aria-label="Email" />
-          <input type="hidden" name="_subject" value="50 Free Prompts Request" />
+          <input type="hidden" name="form" value="newsletter" />
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <button type="submit" id="newsletter-btn">Send the prompts</button>
         </form>
+        <div id="newsletter-error" role="alert" style="display:none;color:#c0392b;font-weight:600;font-size:.95rem;padding:8px 0;">
+          That didn't go through. Please try again, or email <a href="mailto:hello@aigatecrashers.com">hello@aigatecrashers.com</a> and we'll send the prompts.
+        </div>
         <div id="newsletter-success" style="display:none;color:#0fa4d9;font-weight:600;font-size:1rem;padding:8px 0;">
           ✓ You're in! Check your inbox for the 50 prompts.
         </div>
@@ -749,9 +753,12 @@
               body: new FormData(form),
               headers: { 'Accept': 'application/json' }
             }).then(function(r){
+              if (!r.ok) throw new Error('HTTP ' + r.status);
+              document.getElementById('newsletter-error').style.display = 'none';
               document.getElementById('newsletter-success').style.display = 'block';
               form.style.display = 'none';
             }).catch(function(){
+              document.getElementById('newsletter-error').style.display = 'block';
               btn.textContent = 'Send the prompts';
               btn.disabled = false;
             });
