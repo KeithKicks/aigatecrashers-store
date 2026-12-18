@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/styles.css?v=2026-12-18a">
+  <link rel="stylesheet" href="../css/styles.css?v=2026-12-18b">
 
   <style>
     /* === ACCELERATOR CHALLENGE — PAGE-SPECIFIC STYLES === */
@@ -207,20 +207,26 @@
   </style>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "The ChatGPT Accelerator Challenge",
-    "description": "10 challenges. 10 days. One transformation. A structured 10-day curriculum that takes you from casual ChatGPT user to power user — with real projects at every step.",
-    "brand": { "@type": "Brand", "name": "AI Gatecrashers" },
-    "offers": {
-      "@type": "Offer",
-      "price": "27.00",
-      "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock",
-      "url": "https://aigatecrashers.com/products/chatgpt-accelerator-challenge.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "The ChatGPT Accelerator Challenge",
+  "description": "10 challenges. 10 days. One transformation. A structured 10-day curriculum that takes you from casual ChatGPT user to power user \u2014 with real projects at every step.",
+  "image": "https://aigatecrashers.com/assets/og/chatgpt-accelerator-challenge.png",
+  "sku": "chatgpt-accelerator-challenge",
+  "url": "https://aigatecrashers.com/products/chatgpt-accelerator-challenge.html",
+  "brand": {
+    "@type": "Brand",
+    "name": "AI Gatecrashers"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "27.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://aigatecrashers.com/products/chatgpt-accelerator-challenge.html"
   }
+}
   </script>
   <script type="application/ld+json">
   {
@@ -234,37 +240,52 @@
   }
   </script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How much time per day does this require?",
-        "acceptedAnswer": { "@type": "Answer", "text": "30–60 minutes per challenge. Some people binge the whole thing in a weekend." }
-      },
-      {
-        "@type": "Question",
-        "name": "Is this just theory or are there real exercises?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No theory-only content. Every challenge includes hands-on exercises with real outputs you can use immediately." }
-      },
-      {
-        "@type": "Question",
-        "name": "I already use ChatGPT daily — will I learn anything new?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Beta testers who were 'advanced users' said challenges 7–10 changed how they work. The advanced prompting and automation sections go significantly deeper than most daily users ever explore." }
-      },
-      {
-        "@type": "Question",
-        "name": "What if I fall behind the 10-day schedule?",
-        "acceptedAnswer": { "@type": "Answer", "text": "It's fully self-paced. Take 10 days or 10 weeks — your access never expires." }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need a paid ChatGPT subscription?",
-        "acceptedAnswer": { "@type": "Answer", "text": "The free tier works for most challenges. A few advanced exercises benefit from GPT-4 access, but free alternatives are noted throughout." }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much time per day does this require?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each challenge is designed to be completed in 30\u201360 minutes. Most people do one challenge per day. Some binge the whole thing over a weekend \u2014 there's no pace requirement. You'll always have the material available to revisit."
       }
-    ]
-  }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this just theory, or are there real exercises?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every challenge is built around hands-on exercises with real outputs. By the end of Challenge 10, you'll have produced actual work \u2014 prompts, templates, content, analysis, and product concepts \u2014 that you can use or publish immediately. No theory-only sections."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I already use ChatGPT daily \u2014 will I learn anything new?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almost certainly. Our beta testers who considered themselves \"advanced users\" consistently said challenges 7\u201310 changed how they work. The advanced prompting, automation, and product-building sections go significantly deeper than most daily users ever explore. If you've never used system prompts, prompt chaining, or persona-based conversations, you're going to have several \"why didn't I know this sooner\" moments."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I fall behind the 10-day schedule?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's fully self-paced \u2014 the 10-day structure is a recommended cadence, not a hard deadline. Take 10 days or 10 weeks. Your access never expires. Pick it up where you left off whenever your schedule allows."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a paid ChatGPT subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The free tier works for the majority of challenges. A handful of advanced exercises are optimized for GPT-4 and benefit from a ChatGPT Plus subscription \u2014 but alternatives are noted for each one. You can complete the entire challenge for free if needed."
+      }
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -361,6 +382,13 @@
 
       <!-- LEFT COLUMN: Content -->
       <div class="product-content">
+
+        <!-- ANSWER:START -->
+        <section class="content-section quick-answer">
+          <h2>What is The ChatGPT Accelerator Challenge?</h2>
+          <p>The ChatGPT Accelerator Challenge is a 10-day program with one challenge per day. Each challenge is a real project, so you finish as a capable ChatGPT user with work to show for it. It is for beginners, working professionals, educators and trainers. It costs $27 as a one-time payment, you get access right after checkout, and it comes with a 7-day money-back guarantee.</p>
+        </section>
+        <!-- ANSWER:END -->
 
         <!-- Introduction -->
         <section class="content-section">
@@ -640,6 +668,7 @@
       <div class="f-col">
         <h4>Connect</h4>
         <a href="mailto:hello@aigatecrashers.com">hello@aigatecrashers.com</a>
+        <a href="/about/">About</a>
         <a href="/blog/">Blog</a>
         <a href="/#faq">FAQ</a>
         <a href="/#faq">Refund policy</a>
