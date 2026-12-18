@@ -5,6 +5,7 @@
   "scripts": {
     "og": "python3 scripts/gen_og_images.py",
     "sitemap": "python3 scripts/gen_sitemap.py",
+    "llms": "python3 scripts/gen_llms_txt.py",
     "checkout": "python3 scripts/wire_checkout.py --apply",
     "shell": "python3 scripts/sync_shell.py --apply"
   },
