@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/styles.css?v=2026-12-18a">
+  <link rel="stylesheet" href="../css/styles.css?v=2026-12-18b">
 
   <style>
     /* === CHATGPT ACADEMY — PAGE-SPECIFIC STYLES === */
@@ -249,20 +249,33 @@
   </style>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Course",
-    "name": "The ChatGPT Academy",
-    "description": "A clear, beginner-friendly system to get comfortable and confident with ChatGPT — from zero to genuinely capable in days, not months.",
-    "provider": { "@type": "Organization", "name": "AI Gatecrashers" },
-    "offers": {
-      "@type": "Offer",
-      "price": "47.00",
-      "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock",
-      "url": "https://aigatecrashers.com/products/chatgpt-academy.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Product",
+    "Course"
+  ],
+  "name": "The ChatGPT Academy",
+  "description": "A clear, beginner-friendly system to get comfortable and confident with ChatGPT \u2014 from zero to genuinely capable in days, not months.",
+  "image": "https://aigatecrashers.com/assets/og/chatgpt-academy.png",
+  "sku": "chatgpt-academy",
+  "url": "https://aigatecrashers.com/products/chatgpt-academy.html",
+  "provider": {
+    "@type": "Organization",
+    "name": "AI Gatecrashers"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "47.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://aigatecrashers.com/products/chatgpt-academy.html"
+  },
+  "brand": {
+    "@type": "Brand",
+    "name": "AI Gatecrashers"
   }
+}
   </script>
   <script type="application/ld+json">
   {
@@ -276,37 +289,52 @@
   }
   </script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Is this really for beginners, or will I feel lost?",
-        "acceptedAnswer": { "@type": "Answer", "text": "It's genuinely built for beginners — no tech background, no AI experience required. Stage 1 starts at absolute zero and moves at a pace where you always feel capable, never overwhelmed. Hundreds of first-time AI users have completed it." }
-      },
-      {
-        "@type": "Question",
-        "name": "How long does the full Academy take to complete?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Stage 1 (8 lessons) takes most people 2–4 hours at a comfortable pace. Stage 2 (7 lessons + 11 mini-lessons) adds another 4–6 hours. Many people complete Stage 1 in a weekend and work through Stage 2 over the following week. It's fully self-paced — there's no schedule to keep." }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need a paid ChatGPT subscription?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No — ChatGPT's free tier works for the majority of the Academy. A few Stage 2 lessons benefit from GPT-4 access, but alternatives are always noted. You can complete the entire Academy for free if needed." }
-      },
-      {
-        "@type": "Question",
-        "name": "What are the certification badges?",
-        "acceptedAnswer": { "@type": "Answer", "text": "You earn the AI Essentials Certification Badge after completing Stage 1 and the AI Strategist Certification Badge after completing Stage 2. These are shareable credentials you can add to your LinkedIn profile, resume, or email signature." }
-      },
-      {
-        "@type": "Question",
-        "name": "What's the difference between this and the ChatGPT Accelerator Challenge?",
-        "acceptedAnswer": { "@type": "Answer", "text": "The Accelerator Challenge ($27) is a 10-day structured challenge focused on getting you using ChatGPT confidently for daily tasks. The ChatGPT Academy ($47) is a fuller curriculum — 15 lessons plus 11 mini-lessons, two certification stages, and three custom AI tools included as bonuses. If you want more depth and credentials, the Academy is the right choice." }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this really for beginners, or will I feel lost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's genuinely built for beginners \u2014 no tech background, no AI experience required. Stage 1 starts at absolute zero and moves at a pace that always feels manageable. Hundreds of first-time AI users have completed it successfully, including people who were skeptical they could ever \"get\" AI."
       }
-    ]
-  }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to complete?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stage 1 (8 lessons) takes most people 2\u20134 hours at a comfortable pace. Stage 2 (7 lessons + 11 mini-lessons) adds another 4\u20136 hours. Many people complete Stage 1 over a weekend and work through Stage 2 during the following week. It's 100% self-paced \u2014 no schedule, no deadlines. Your access never expires."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a paid ChatGPT subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No \u2014 ChatGPT's free tier works for the majority of the Academy. A handful of Stage 2 exercises benefit from GPT-4 access, but free alternatives are always noted. You can complete the entire Academy without spending anything extra on tools."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the certification badges and how do I use them?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You earn the AI Essentials Certification Badge after completing Stage 1, and the AI Strategist Certification Badge after completing Stage 2. Both are shareable digital credentials \u2014 add them to your LinkedIn profile, resume, email signature, or your own website to demonstrate your AI proficiency."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between this and the ChatGPT Accelerator Challenge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Accelerator Challenge ($27) is a 10-day structured challenge focused on daily hands-on practice. The Academy ($47) is a fuller two-stage curriculum \u2014 15 core lessons, 11 mini-lessons, certification badges, and three AI tools included as bonuses. If you want structured depth and shareable credentials, the Academy is the right choice."
+      }
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -398,6 +426,13 @@
 
       <!-- LEFT COLUMN: Content -->
       <div class="product-content">
+
+        <!-- ANSWER:START -->
+        <section class="content-section quick-answer">
+          <h2>What is The ChatGPT Academy?</h2>
+          <p>The ChatGPT Academy is a beginner course that teaches you to use ChatGPT with confidence. It has 15 lessons in two stages, 2 certification badges and 3 AI tools, with lifetime access. It is for people who are new to AI or feel behind. It costs $47 as a one-time payment, you get access right after checkout, and it comes with a 30-day money-back guarantee.</p>
+        </section>
+        <!-- ANSWER:END -->
 
         <!-- Introduction -->
         <section class="content-section">
@@ -755,6 +790,7 @@
       <div class="f-col">
         <h4>Connect</h4>
         <a href="mailto:hello@aigatecrashers.com">hello@aigatecrashers.com</a>
+        <a href="/about/">About</a>
         <a href="/blog/">Blog</a>
         <a href="/#faq">FAQ</a>
         <a href="/#faq">Refund policy</a>

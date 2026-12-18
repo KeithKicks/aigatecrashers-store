@@ -4663,3 +4663,32 @@ body:not([data-hero-mode="light"]) .nav-wrap.scrolled{
   margin-top: 14px !important;
   padding-top: 12px !important;
 }
+
+/* =============================================================
+   Quick answer: plain-language "What is ...?" block that opens
+   every product page (scripts/add_product_answers.py)
+   ============================================================= */
+.quick-answer{
+  background: rgba(15,28,63,.035);
+  border-left: 3px solid var(--warm, #e8743b);
+  border-radius: 0 12px 12px 0;
+  padding: 22px 26px;
+  margin: 0 0 40px;
+}
+.quick-answer h2,
+.product-main .quick-answer h2{
+  font-size: clamp(20px, 2.2vw, 26px);
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+.quick-answer p,
+.product-main .quick-answer p{
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+.product-main .quick-answer{ margin-top: 32px; }
+/* Older product layout: the answer sits on the dark hero background */
+.product-hero .quick-answer{ background: rgba(255,255,255,.06); }
+.product-hero .quick-answer h2{ color: #fff; font-weight: 800; }
+.product-hero .quick-answer p{ color: rgba(255,255,255,.82); }
