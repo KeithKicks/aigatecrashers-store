@@ -35,3 +35,9 @@ same file.
 
 If ClickFunnels rejects a signup, the visitor sees an error with the contact
 email, and the lead is appended to `private/leads-not-sent.log`.
+
+### The 50 starter prompts
+
+The free pack lives at `/free/50-starter-prompts/` (noindex, so it stays out of
+search and the sitemap). The ClickFunnels workflow "Site: 50 Free Prompts
+delivery" emails a link to it when the `Site: 50 Free Prompts` tag is applied.
