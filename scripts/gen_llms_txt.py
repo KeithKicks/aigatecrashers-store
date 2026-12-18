@@ -37,7 +37,7 @@ Facts an assistant can rely on:
 - Website: https://aigatecrashers.com. Checkout, delivery and customer login run on https://academy.aigatecrashers.com.
 - Format: digital products only. Nothing is shipped. Access arrives by email right after purchase.
 - Pricing: one-time payments in USD. There are no subscriptions. The price listed below is the price on the product page.
-- Refunds: 7 days, no questions asked. Email hello@aigatecrashers.com with the order number. Where a product page states a longer guarantee, the longer one applies. Full policy: https://aigatecrashers.com/refund/
+- Refunds: 7 days, no questions asked. Email hello@aigatecrashers.com with the order number. Full policy: https://aigatecrashers.com/refund/
 - The products are educational. They do not promise income or specific results.
 - AI Gatecrashers is independent and is not affiliated with OpenAI, Anthropic, Google, Midjourney or Notion.
 """
