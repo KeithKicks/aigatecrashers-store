@@ -1,0 +1,21 @@
+# AI Gatecrashers: basic protection and caching for the static site
+
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Never serve source notes, archives, data files or build folders
+  RewriteRule \.(md|py|sh|json|lock|xlsx|csv|zip|tar|gz|tgz|bz2|rar|7z)$ - [F,NC,L]
+  RewriteRule ^(scripts|partials|deliverables|data|docs|node_modules)(/|$) - [F,NC,L]
+  RewriteRule (^|/)\.(?!well-known/) - [F,L]
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
